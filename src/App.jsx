@@ -1,0 +1,19 @@
+import "./App.css";
+
+import React from "react";
+
+function App() {
+  const [num, setNum] = React.useState(0);
+
+  return (
+    <div className="app-container">
+      <h1 className="counter-heading">Current Number: {num}</h1>
+      <div className="button-container">
+        <button className="counter-button" onClick={() => setNum(num + 1)}>Add 1</button>
+        <button className="counter-button" onClick={() => setNum(num - 1)}>Subtract 1</button>
+      </div>
+    </div>
+  );
+}
+
+export default App;
